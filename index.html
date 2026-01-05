@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+    
+    
+
+</head>
+
+<body class="layout">
+    <header>
+        <nav class="nav-bar">
+            <div class="logo">
+                <span class="logo-icon">☀</span>
+                <h2 class="logo-name">BEAM INFOTECH PVT LTD</h2>
+            </div>
+            <div class="topbar">
+                <div class="search-bar">
+                    <input class="search" type="text" placeholder="Search anything" />
+                    <img src="assets/search_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                </div>
+                <div class="profile">
+                    <div class="avatar">
+                        <img src="assets/sample.jpg" alt="">
+                    </div>
+                    <div>
+                        <h4>Ankita Yadav</h4>
+                        <span>Master</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="main-content">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+
+            <ul class="menu">
+                <li class="active">
+                    <img src="assets/dashboard_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+
+                    Dashboard
+                </li>
+                <li>
+                    <img src="assets/data_table_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Data
+                </li>
+                <li>
+                    <img src="assets/supervised_user_circle_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    User Management
+                </li>
+                <li>
+                    <img src="assets/devices_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Device Management</li>
+                <li>
+                    <img src="assets/lab_profile_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Download Reports</li>
+                <li>
+                    <img src="assets/bug_report_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">Testing Device</li>
+                <li>
+                    <img src="assets/inventory_2_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Inventory Management</li>
+                <li>
+                    <img src="assets/settings_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                    Settings</li>
+            </ul>
+
+            <div class="logout">
+                <img src="assets/logout_24dp_E3E3E3_FILL0_wght400_GRAD0_opsz24.svg" alt="">
+                Logout
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+
+
+            <!-- Heading -->
+            <section class="heading">
+                <h1>Dashboard Overview</h1>
+                <p>Master role - Complete system Monitoring</p>
+            </section>
+
+            <!-- Stats Cards -->
+            <section class="cards">
+                <div class="card">
+                    <h3>Total Lights</h3>
+                    <p class="value">15,847</p>
+                    <span class="up">
+                        <strong>
+                            ↑ 12%
+                        </strong> from last month</span>
+                </div>
+
+                <div class="card">
+                    <h3>Healthy Lights</h3>
+                    <p class="value">14,923</p>
+                    <span class="up">
+                        <strong>
+                            ↑ 8%
+                        </strong> from last month</span>
+                </div>
+
+                <div class="card">
+                    <h3>Faulty Lights</h3>
+                    <p class="value">924</p>
+                    <span class="down">
+                        <strong>
+                            ↓ 3%
+                        </strong> from last month</span>
+                </div>
+
+                <div class="card">
+                    <h3>Energy Saving</h3>
+                    <p class="value">1.2M KWh</p>
+                    <span class="up"><strong>
+                            ↑ 15%
+                        </strong> from last month</span>
+                </div>
+            </section>
+
+            <!-- Location Stats -->
+            <section class="cards small-cards">
+                <div class="card">
+                    <h3>Total Districts</h3>
+                    <p class="value">24</p>
+                </div>
+
+                <div class="card">
+                    <h3>Blocks</h3>
+                    <p class="value">186</p>
+                </div>
+
+                <div class="card">
+                    <h3>Panchayat</h3>
+                    <p class="value">1,247</p>
+                </div>
+
+                <div class="card">
+                    <h3>Ward</h3>
+                    <p class="value">3,482</p>
+                </div>
+            </section>
+
+            <!-- Environmental Impact -->
+            <section class="impact">
+                <h2>Environmental Impact</h2>
+
+                <div class="impact-cards">
+                    <div class="impact-card">
+                        <div class="icon">
+                        </div>
+                        <h4>CO₂ Recycled</h4>
+                        <p>2,847 tons</p>
+                    </div>
+
+                    <div class="impact-card">
+                        <div class="icon">
+                        </div>
+                        <h4>Emission Reduction</h4>
+                        <p>4,523 tons</p>
+                    </div>
+
+                    <div class="impact-card">
+                        <div class="icon">
+                        </div>
+                        <h4>Trees Equivalent</h4>
+                        <p>12,450</p>
+                    </div>
+
+                    <div class="impact-card">
+                        <div class="icon">
+                        </div>
+                        <h4>Energy Saved</h4>
+                        <p>1.2M KWh</p>
+                    </div>
+                </div>
+            </section>
+
+
+        </main>
+    </div>
+
+
+    <script src="index.js"></script>
+</body>
+
+</html>
